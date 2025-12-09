@@ -17,9 +17,9 @@ function App() {
         </a>
       </div>
 
-      <h1>Vite + React</h1>
+      <h1>helllloo</h1>
 
-      <p>hellllloooo</p>
+      <p>ввавапвапа</p>
 
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
